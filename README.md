@@ -9,14 +9,14 @@ An admin screen for [siteinel/guard](https://github.com/Siteinel/siteinel-inengi
 ## Install
 
 ```bash
-composer require siteinel/guard-ui:^0.1@beta siteinel/guard:^0.1@beta siteinel/laravel:^0.1@beta
+composer require siteinel/guard-ui:^0.1@beta siteinel/guard:^0.1@beta siteinel/laravel:^0.1@beta inengine/modulus:^0.1@beta
 php artisan modulus:enable siteinel/guard
 php artisan modulus:enable siteinel/guard-ui
 ```
 
 With cached routes, run `php artisan route:cache` again after enabling.
 
-The screen is at `/siteinel`, for users with the role `admin`. Path, middleware, view and layout are in `config/siteinel-guard-ui.php` (`php artisan vendor:publish --tag=siteinel-guard-ui-config`).
+The screen is at `/siteinel`, for signed-in users with the role `admin`. Your app needs a route named `login`, which `inengine/user-ui` brings, and the middleware alias `role`, which you register in `bootstrap/app.php` as `Spatie\Permission\Middleware\RoleMiddleware`. Without them the screen answers with an error. Path, middleware, view and layout are in `config/siteinel-guard-ui.php` (`php artisan vendor:publish --tag=siteinel-guard-ui-config`).
 
 ## Your own design
 
