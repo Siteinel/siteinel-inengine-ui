@@ -1,7 +1,5 @@
 # Siteinel settings screen for InEngine (beta)
 
-> **Not released yet.** The code comes with the first release, and the commands below work from then on.
-
 [![Tests](https://github.com/Siteinel/siteinel-inengine-ui/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Siteinel/siteinel-inengine-ui/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/Siteinel/siteinel-inengine-ui?include_prereleases)](https://github.com/Siteinel/siteinel-inengine-ui/releases)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE.txt)
@@ -36,7 +34,7 @@ The standard view is plain markup. Point `view` at a view of your own, and `layo
 | `$pathTexts`, `$switchTexts` | Settings: name => `label` and `help`. Bind `paths.{name}` (text) and `switches.{name}` (checkbox) |
 | `$visits`, `$outcomes` | All requests: name of the period => `total` and `counts` by outcome, and outcome => name. Empty when `count_visits` is off |
 | `$textTexts` | Texts of the owner: setting => `label`, `help`, `lines`. Bind `texts.{name}` |
-| `$countryText`, `$countryNames`, `$blocksCountries` | Blocking countries: texts (`label`, `help`, `locked`, `credit`, `credit_url`), code => name, and whether the plan has it. Bind `countries` (checkboxes). Show the credit as a link: the license of DB-IP asks for it |
+| `$countryText`, `$countryNames`, `$hasCountryFile` | Blocking countries: texts (`label`, `help`, `without_file`, `credit`, `credit_url`), code => name, and whether the plan has the country file. Without it, show `without_file` too. Bind `countries` (checkboxes). Show the credit as a link: the license of DB-IP asks for it |
 | `$only` | Paths that are checked, empty for all |
 | `$robotsLines` | Lines missing from robots.txt, or an empty string |
 | `$previews` | `captcha` and `block` => address |
